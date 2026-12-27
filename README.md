@@ -15,17 +15,13 @@ Simple, short **SOD (Start of Day)** and **EOD (End of Day)** training diary for
 
 - [`daily_diary.txt`](./daily_diary.txt) — Starts directly from **Day 1 | 03 August 2026 (Monday)** and ends at **Day 88 | 02 December 2026 (Wednesday)** (02 August 2026 was a Sunday). Written in short, simple English with Medium blog links and LinkedIn post links placed in EOD.
 
-## Date Shift Rule
-
-All actual Medium blog dates and 2026 LinkedIn post dates were shifted forward by **+1 month**:
-- If the next month has fewer days (e.g., `31 Aug` → September), it moves to the last day of that month (`30 Sep`).
-- If the shifted date falls on a Saturday or Sunday, it moves to the **next Monday**.
 
 ## Medium Blogs Added in EOD (8 Posts)
 
 | Day | Date | Title | Link |
 |---|---|---|---|---|
 | Day 5 | 07 Aug 2026 (Fri) | Python as a beginner… | [Read](https://medium.com/@Lalit-Mittal/python-as-a-beginner-0a5dfdc63893) |
+
 | Day 6 | 10 Aug 2026 (Mon) | Git and GitHub | [Read](https://medium.com/@Lalit-Mittal/git-and-github-6dd007af7e57) |
 | Day 10 | 14 Aug 2026 (Fri) | Mastering Python Functions | [Read](https://medium.com/@Lalit-Mittal/mastering-python-functions-032225435736) |
 | Day 11 | 17 Aug 2026 (Mon) | Python File Handling: A Simple Guide for Beginners | [Read](https://medium.com/@Lalit-Mittal/python-file-handling-%E3%85%A4-%E3%85%A4-%E3%85%A4-%E3%85%A4%E3%85%A4%E3%85%A4-a-simple-guide-for-beginners-94e95e849bad) |
