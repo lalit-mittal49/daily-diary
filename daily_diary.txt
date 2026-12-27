@@ -1,0 +1,1128 @@
+========================================================================================
+DAILY TRAINING DIARY (SOD & EOD LOG)
+Six-Month Industrial Training — Python with Generative AI & LLM Engineering
+========================================================================================
+Intern Name        : Lalit Kumar (Medium / GitHub: Lalit Mittal | @Lalit-Mittal / @lalit-mittal49)
+University Roll No.: 2302592  |  College Roll No.: 2315137
+Institution        : Guru Nanak Dev Engineering College, Ludhiana (B.Tech CSE)
+Organization       : NetSquare Softwares Pvt. Ltd., Sector 74, Phase 8B, Mohali, Punjab
+Mentor             : Jaspinder Kaur
+Project Manager/MD : Inderpal Singh
+Certificate Ref.   : NSS/HR/OFF/190 (Dated: 02 Dec 2026)
+Training Period    : 02 August 2026 to 02 December 2026
+Diary Coverage     : Monday, 03 August 2026 to Wednesday, 02 December 2026
+Working Days Logged: 88 Weekdays (Saturdays & Sundays Excluded; 02 Aug 2026 was Sunday)
+Curriculum Source  : Python with Gen AI — NetSquare Softwares | Final Plan (Weeks 1–26)
+Medium Profile     : https://medium.com/@Lalit-Mittal
+Capstone Repo      : https://github.com/lalit-mittal49/health-assistant-ai
+========================================================================================
+
+PUBLISHED MEDIUM BLOGS (@Lalit-Mittal)
+----------------------------------------------------------------------------------------
+Note: Retrieved from public RSS feed (https://medium.com/feed/@Lalit-Mittal).
+Unpublished drafts in the logged-in Medium dashboard require browser access.
+
+[A] Published Within Diary Window (02 Aug 2026 – 02 Dec 2026):
+  1. 31 Aug 2026 (Mon) — Demystifying LLM APIs: How Python Connects to Modern Language Models
+     URL  : https://medium.com/@Lalit-Mittal/demystifying-llm-apis-how-python-connects-to-modern-language-models-99b07de00091
+     Tags : python, prompt-engineering, api, llm
+
+[B] Published Prior to Diary Window (July 2026 — Referenced in Week 1 Onboarding):
+  1. 07 Jul 2026 (Tue) — Python as a beginner…
+     URL  : https://medium.com/@Lalit-Mittal/python-as-a-beginner-0a5dfdc63893
+  2. 08 Jul 2026 (Wed) — Git and GitHub
+     URL  : https://medium.com/@Lalit-Mittal/git-and-github-6dd007af7e57
+  3. 14 Jul 2026 (Tue) — Mastering Python Functions
+     URL  : https://medium.com/@Lalit-Mittal/mastering-python-functions-032225435736
+  4. 17 Jul 2026 (Fri) — Python File Handling: A Simple Guide for Beginners
+     URL  : https://medium.com/@Lalit-Mittal/python-file-handling-%E3%85%A4-%E3%85%A4-%E3%85%A4-%E3%85%A4%E3%85%A4%E3%85%A4-a-simple-guide-for-beginners-94e95e849bad
+  5. 27 Jul 2026 (Mon) — Mastering the Big Four: Python's Essential Data Science Libraries
+     URL  : https://medium.com/@Lalit-Mittal/mastering-the-big-four-pythons-essential-data-science-libraries-102bc9c882be
+  6. 29 Jul 2026 (Wed) — The Definitive Guide to Python Naming Conventions
+     URL  : https://medium.com/@Lalit-Mittal/the-definitive-guide-to-python-naming-conventions-4f83b7a2f2c1
+  7. 31 Jul 2026 (Fri) — Demystifying ML: A Beginner's Guide
+     URL  : https://medium.com/@Lalit-Mittal/demystifying-ml-a-beginners-guide-0e68fcee0a7d
+========================================================================================
+
+NOTE: 02 August 2026 fell on a SUNDAY and is excluded. Entries begin on Monday, 03 August 2026.
+
+========================================================================================
+MONTH: AUGUST 2026
+========================================================================================
+
+Day 01 | 03 August 2026 (Monday) | Week 1 | Internship Onboarding & Tooling
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Attend NetSquare Softwares onboarding orientation and review company overview, internship rules, and evaluation criteria.
+  - Set up Slack workspace channels, Notion documentation workspace, and Git/GitHub repositories.
+  - Review the 26-week Python with Gen AI syllabus TOC and audit the 7 technical blogs already published on Medium (@Lalit-Mittal) in July 2026.
+EOD (End of Day):
+  - Completed onboarding briefing covering reporting structure, mentor check-ins with Jaspinder Kaur, and weekly assessment rubrics.
+  - Posted Slack introduction message and configured local Git identity, GitHub SSH/credential access, and Notion daily log template.
+  - Catalogued prior July Medium posts (Python basics, Git & GitHub, Functions, File Handling, NumPy/Pandas/Matplotlib/Seaborn, Naming Conventions, and Demystifying ML) as the onboarding baseline.
+Note / Status: Baseline setup complete; aligned daily SOD/EOD reporting format with NetSquare Softwares expectations.
+
+Day 02 | 04 August 2026 (Tuesday) | Week 1 | Internship Onboarding & Tooling
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Practice Git branching, pull requests, merge conflict resolution, and conventional commit messages.
+  - Configure Python 3.11+ virtual environment tooling (venv, pip, requirements.txt) and IDE linting.
+  - Draft the blog writing workflow and topic calendar inside Notion.
+EOD (End of Day):
+  - Created feature branches, opened and merged test pull requests, and resolved a simulated merge conflict cleanly.
+  - Standardized local development environment with isolated virtual environments and PEP 8 formatting rules matching my July Medium naming-conventions guide.
+  - Documented Git & GitHub workflow notes and planned upcoming technical blogs aligned to the Gen AI roadmap.
+Note / Status: Environment and branching conventions finalized for upcoming Python foundation projects.
+
+Day 03 | 05 August 2026 (Wednesday) | Week 1 | Internship Onboarding & Tooling
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Organize Notion documentation structure for weekly notes, code snippets, assessments, and blog drafts.
+  - Review Slack communication etiquette for daily SOD/EOD updates, blockers, and mentor code reviews.
+  - Study software documentation best practices for README files and reproducible setup guides.
+EOD (End of Day):
+  - Built Notion databases linking daily logs, module checklists, and technical blog drafts across all curriculum phases.
+  - Shared daily standup format and confirmed weekly Friday review checkpoints with mentor Jaspinder Kaur.
+  - Created a reusable GitHub README template with installation steps, usage examples, and project structure sections.
+Note / Status: Documentation hygiene established before moving into practical Python engineering.
+
+Day 04 | 06 August 2026 (Thursday) | Week 1 | Internship Onboarding & Tooling
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Revise core Python and ML prerequisites covered in July Medium posts (functions, file handling, data libraries, ML basics).
+  - Outline the onboarding technical blog review checklist (readability, code examples, headings, tags).
+  - Prepare for Week 1 MCQ and practical readiness assessment.
+EOD (End of Day):
+  - Completed revision exercises on Python functions, lambda expressions, CSV/JSON file operations, and NumPy/Pandas fundamentals.
+  - Peer-reviewed blog formatting standards including SEO tags, clear subtitles, and runnable code blocks.
+  - Compiled quick-reference cheat sheet covering Git commands, virtual environments, and Python packaging.
+Note / Status: Ready for Week 1 professional work readiness evaluation.
+
+Day 05 | 07 August 2026 (Friday) | Week 1 | Internship Onboarding & Tooling
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Attempt Week 1 onboarding MCQ and practical assessment (Slack intro, GitHub repo setup, Notion log, blog readiness).
+  - Review feedback on repository structure and documentation quality.
+  - Summarize Week 1 progress and preview Week 2–4 Python Project Foundations tasks.
+EOD (End of Day):
+  - Completed Week 1 MCQ and practical verification covering Git workflows, Slack reporting, and Notion documentation.
+  - Incorporated mentor feedback to tighten commit message clarity and keep daily SOD/EOD updates concise and measurable.
+  - Archived Week 1 deliverables in Notion and set objectives for CLI tools and file handling next week.
+Note / Status: Assessment: Week 1 MCQ + Practical (Professional Work Readiness) completed.
+
+Day 06 | 10 August 2026 (Monday) | Week 2–4 | Python Project Foundations
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study CLI application design using argparse and pathlib for clean cross-platform utility scripts.
+  - Design a Python CLI file-organizer utility supporting dry-run mode and custom extension filters.
+  - Apply modular function design and type annotations throughout the script.
+EOD (End of Day):
+  - Built a working CLI file organizer with subcommands, flags, help text, and safe dry-run previews.
+  - Refactored repetitive file operations into reusable helper functions with proper docstrings and error handling.
+  - Verified script execution on sample folders containing text, CSV, JSON, and image files.
+Note / Status: Hands-on progress on production-grade CLI tooling.
+
+Day 07 | 11 August 2026 (Tuesday) | Week 2–4 | Python Project Foundations
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement robust file handling pipelines for plain text, CSV, and JSON datasets with encoding safety.
+  - Practice context managers (with), atomic writes, and schema sanity checks when reading external data.
+  - Add exception handling for missing files, permission errors, and malformed JSON inputs.
+EOD (End of Day):
+  - Developed a data converter CLI tool transforming CSV records into validated JSON summaries and plain-text reports.
+  - Added defensive parsing and clear error messages for corrupted rows, missing headers, and encoding mismatches.
+  - Cross-checked implementation against my July Medium article on Python File Handling and updated code examples.
+Note / Status: Reusable I/O utilities added to the Python Foundations repository.
+
+Day 08 | 12 August 2026 (Wednesday) | Week 2–4 | Python Project Foundations
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build a Python API consumer using requests with sessions, query parameters, timeouts, and status checks.
+  - Handle environment-based configuration using .env files and python-dotenv without committing secrets.
+  - Parse nested JSON API responses into clean dataclasses.
+EOD (End of Day):
+  - Implemented a REST API consumer client supporting GET/POST requests, custom headers, request timeouts, and pagination.
+  - Added .gitignore rules for .env files and created an .env.example template for safe sharing.
+  - Parsed external JSON payloads into typed Python objects with clean terminal output.
+Note / Status: API integration pattern ready to be reused later for LLM API calls.
+
+Day 09 | 13 August 2026 (Thursday) | Week 2–4 | Python Project Foundations
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Apply Object-Oriented Programming (classes, encapsulation, inheritance, composition, dataclasses) to refactor the CLI and API consumer.
+  - Integrate Python's built-in logging module with rotating file handlers and structured log levels.
+  - Write unit tests covering core parsing and client error paths.
+EOD (End of Day):
+  - Refactored procedural scripts into clean OOP modules separating configuration, API client, storage, and CLI presentation.
+  - Replaced all print() debugging with configurable logging output (INFO, WARNING, ERROR) written to both console and log files.
+  - Verified core utility behavior with automated pytest tests and pushed feature branch commits to GitHub.
+Note / Status: Codebase transitioned from scripts to maintainable modular Python packages.
+
+Day 10 | 14 August 2026 (Friday) | Week 2–4 | Python Project Foundations
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Finalize the Python Project Foundations mini-project (CLI utility automation scripts + API consumer).
+  - Complete the Week 2–4 MCQ and practical assessment.
+  - Document code walkthrough and review mentor feedback on OOP and logging practices.
+EOD (End of Day):
+  - Completed and tagged the Foundations repository with README documentation, sample configs, and test instructions.
+  - Completed MCQ and practical review demonstrating CLI design, file I/O, OOP, structured logging, and Git workflow.
+  - Noted mentor tips on dependency pinning and keeping HTTP timeouts explicit for production resilience.
+Note / Status: Assessment: Week 2–4 MCQ + Practical (Production-grade Python skills) completed.
+
+Day 11 | 17 August 2026 (Monday) | Week 5–6 | Advanced Python Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study Python concurrency models: threading, multiprocessing, and asyncio event loops.
+  - Understand the GIL and identify when workloads are I/O-bound vs CPU-bound.
+  - Write small benchmark scripts comparing synchronous vs async HTTP fetch patterns.
+EOD (End of Day):
+  - Built asyncio + aiohttp demo fetching multiple endpoints concurrently with bounded semaphores.
+  - Measured clear latency reduction for I/O-bound tasks compared to sequential requests calls.
+  - Documented decision guidelines on choosing asyncio vs concurrent.futures.ProcessPoolExecutor.
+Note / Status: Stronger intuition for scalable backend execution patterns.
+
+Day 12 | 18 August 2026 (Tuesday) | Week 5–6 | Advanced Python Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement parallel CPU-bound data processing using multiprocessing pools and chunked task queues.
+  - Handle inter-process exceptions, worker timeouts, and graceful shutdown signals.
+  - Compare memory usage and throughput across single-process and multi-process runs.
+EOD (End of Day):
+  - Created a multi-process log parser crunching synthetic server logs in parallel chunks.
+  - Added safe error aggregation and worker teardown logic to avoid orphan processes.
+  - Benchmarked speedup across chunk sizes and logged timing metrics for comparison.
+Note / Status: Parallel batch processing module added to the Advanced Python repo.
+
+Day 13 | 19 August 2026 (Wednesday) | Week 5–6 | Advanced Python Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Profile Python code using cProfile, time.perf_counter, and generator-based streaming pipelines.
+  - Optimize memory-heavy file processing by replacing list accumulation with iterators and generators.
+  - Design the architecture for the Data Pipeline Log Analyzer project.
+EOD (End of Day):
+  - Identified hot parsing loops via cProfile and cut regex overhead with pre-compiled patterns.
+  - Converted full-file loading into lazy generator streams capable of processing large log files with low RAM.
+  - Finalized schema and pipeline stages for the async/multiprocess log analyzer.
+Note / Status: Performance optimization reduced peak memory usage dramatically.
+
+Day 14 | 20 August 2026 (Thursday) | Week 5–6 | Advanced Python Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build the complete Data Pipeline Log Analyzer combining streaming ingestion, multiprocessing aggregation, and async alert reporting.
+  - Add structured JSON output reports highlighting error spikes, latency percentiles, and top failing endpoints.
+  - Write integration tests simulating large mixed-severity log streams.
+EOD (End of Day):
+  - Implemented end-to-end log analyzer producing p50/p95 latency summaries and anomaly counts.
+  - Added configurable worker count, batch size, and retry-safe async webhook notification stub.
+  - Verified correctness against deterministic test fixtures and confirmed zero dropped records.
+Note / Status: Log analyzer pipeline functional and benchmarked locally.
+
+Day 15 | 21 August 2026 (Friday) | Week 5–6 | Advanced Python Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Polish documentation, benchmark tables, and architecture notes for the Data Pipeline Log Analyzer.
+  - Participate in the Week 5–6 Practical Review with mentor Jaspinder Kaur.
+  - Reflect on backend scalability takeaways ahead of NLP Fundamentals.
+EOD (End of Day):
+  - Presented profiling results, concurrency trade-offs, and failure-handling design during practical review.
+  - Applied reviewer feedback to tighten backpressure handling in the async producer-consumer queue.
+  - Updated Notion notes summarizing Advanced Python Systems and previewed Week 7 NLP concepts.
+Note / Status: Assessment: Week 5–6 Practical Review (Scalable backend thinking) completed.
+
+Day 16 | 24 August 2026 (Monday) | Week 7 | NLP Fundamentals
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study NLP preprocessing: tokenization (whitespace, word, subword/BPE), normalization, and stop-word considerations.
+  - Explore vector embeddings and cosine similarity for measuring semantic relatedness.
+  - Implement a lightweight TF-IDF and cosine-similarity search notebook in Python.
+EOD (End of Day):
+  - Built tokenization comparison scripts showing how subword tokenizers handle rare terms and punctuation.
+  - Computed cosine similarity matrices over sample text sentences to rank semantic matches.
+  - Saved reproducible NLP Fundamentals notebook with explanatory markdown notes.
+Note / Status: Clear grasp of how raw text becomes numerical vectors for ML/LLM models.
+
+Day 17 | 25 August 2026 (Tuesday) | Week 7 | NLP Fundamentals
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study text classification pipelines, gradient descent, loss functions (cross-entropy), and how weights update during training.
+  - Connect optimization fundamentals to weights and parameters inside modern LLMs.
+  - Train a baseline sentiment/topic text classifier and inspect confusion matrix metrics.
+EOD (End of Day):
+  - Implemented gradient descent visualization and traced loss reduction across epochs on a toy linear model.
+  - Trained a scikit-learn text classification baseline achieving solid precision/recall on evaluation split.
+  - Completed Week 7 MCQ & practical check summarizing tokenization, embeddings, loss, and weight updates.
+Note / Status: Assessment: Week 7 MCQ + Practical (NLP core understanding) completed.
+
+Day 18 | 26 August 2026 (Wednesday) | Week 8–9 | Hugging Face & Fine-Tuning
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Explore the Hugging Face transformers, datasets, and tokenizers ecosystem.
+  - Run inference pipelines for text classification, summarization, and named entity recognition locally.
+  - Compare pretrained encoder models (e.g., DistilBERT) vs decoder-only LLM architectures.
+EOD (End of Day):
+  - Loaded Hugging Face datasets and tokenized text batches with padding, truncation, and attention masks.
+  - Tested pretrained pipeline() tasks and recorded inference speed and output quality differences.
+  - Documented model-card inspection checklist (license, base dataset, context length, parameter count).
+Note / Status: Comfortable navigating Hugging Face Hub and Transformer pipelines.
+
+Day 19 | 27 August 2026 (Thursday) | Week 8–9 | Hugging Face & Fine-Tuning
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study parameter-efficient fine-tuning concepts: LoRA (Low-Rank Adaptation) and PEFT.
+  - Understand why freezing base weights and training low-rank adapters reduces VRAM and overfitting risk.
+  - Prepare a labeled classification dataset and configure Trainer / LoRA hyperparameters.
+EOD (End of Day):
+  - Set up a LoRA/PEFT fine-tuning experiment tracking trainable parameter percentage versus full fine-tuning.
+  - Logged training loss, validation accuracy, and F1 score across epochs to compare checkpoint progress.
+  - Saved adapter weights separately from base model files for lightweight storage and reuse.
+Note / Status: LoRA workflow validated on a compact NLP classification dataset.
+
+Day 20 | 28 August 2026 (Friday) | Week 8–9 | Hugging Face & Fine-Tuning
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Evaluate the fine-tuned NLP model on held-out examples and analyze false positives/negatives.
+  - Prepare model evaluation summary (accuracy, precision, recall, F1, latency) for Model Review.
+  - Draft outline for upcoming Medium blog comparing LLM APIs vs local Hugging Face models.
+EOD (End of Day):
+  - Completed Week 8–9 Model Review comparing baseline classifier performance against the fine-tuned Transformer/LoRA model.
+  - Documented error analysis cases such as negation and sarcasm where context nuance mattered.
+  - Structured outline and Python code snippets for the *Demystifying LLM APIs* Medium article.
+Note / Status: Assessment: Week 8–9 Model Review (Model producer skills) completed.
+
+Day 21 | 31 August 2026 (Monday) | Week 10–11 | OpenAI / LLM APIs (Deep)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Finalize, proofread, and publish the technical blog 'Demystifying LLM APIs: How Python Connects to Modern Language Models' on Medium (@Lalit-Mittal).
+  - Verify all Google GenAI SDK setup snippets, API key security patterns, and system instruction examples.
+  - Begin hands-on deep dive into LLM API chat completion flows.
+EOD (End of Day):
+  - Published on Medium: 'Demystifying LLM APIs: How Python Connects to Modern Language Models' (https://medium.com/@Lalit-Mittal/demystifying-llm-apis-how-python-connects-to-modern-language-models-99b07de00091) with tags: python, prompt-engineering, api, llm.
+  - Blog covered: what an LLM is, LLM APIs vs local Hugging Face models, Python-to-model bridge, API key security via env vars, Google GenAI SDK setup, first LLM request, system instructions/config parameters, and LLM vs API vs Application.
+  - Shared published article link on Slack and logged it in Notion.
+Note / Status: Milestone: Medium blog published (Mon, 31 Aug 2026, 12:51 GMT / 18:21 IST).
+
+========================================================================================
+MONTH: SEPTEMBER 2026
+========================================================================================
+
+Day 22 | 01 September 2026 (Tuesday) | Week 10–11 | OpenAI / LLM APIs (Deep)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Practice chat completion APIs focusing on message roles (system, user, assistant) and multi-turn conversation history.
+  - Experiment with generation parameters (temperature, top_p, max_output_tokens) across creative vs deterministic tasks.
+  - Track token usage and cost estimation per request.
+EOD (End of Day):
+  - Built a reusable LLM wrapper class managing conversation history trimming and role formatting.
+  - Compared deterministic (temperature=0.0) vs exploratory (temperature=0.8) outputs on summarization and Q&A prompts.
+  - Added request/response token logging to estimate API usage accurately.
+Note / Status: Solid understanding of role hierarchy and sampling controls in LLM APIs.
+
+Day 23 | 02 September 2026 (Wednesday) | Week 10–11 | OpenAI / LLM APIs (Deep)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement embedding generation via API and build a small semantic embedding search script.
+  - Compare API-based embeddings against local sentence-transformer embeddings for latency and cost.
+  - Store sample embeddings in a serialized local index for fast lookup.
+EOD (End of Day):
+  - Built an embedding search utility that indexes FAQ documents and retrieves top-k semantic matches via cosine similarity.
+  - Measured query latency and verified relevance on paraphrased user queries where keyword matching failed.
+  - Documented trade-offs between cloud embedding APIs and local embedding models.
+Note / Status: Embedding search prototype completed for Week 10–11 deliverables.
+
+Day 24 | 03 September 2026 (Thursday) | Week 10–11 | OpenAI / LLM APIs (Deep)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement function calling / tool schemas and strict JSON structured outputs with Pydantic validation.
+  - Add reliability layers: retry logic with exponential backoff, rate-limit handling, timeout guards, and safety filters.
+  - Integrate fallback responses when an API quota or transient error occurs.
+EOD (End of Day):
+  - Built a tool-calling demo where the LLM extracts structured parameters and triggers deterministic Python calculator/lookup functions.
+  - Added exponential backoff retries for HTTP 429/5xx errors and schema validation loops for malformed JSON.
+  - Tested safety-refusal handling and ensured API keys are never exposed in logs or stack traces.
+Note / Status: Production-ready LLM API resilience patterns implemented.
+
+Day 25 | 04 September 2026 (Friday) | Week 10–11 | OpenAI / LLM APIs (Deep)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Combine chat history, roles, function calling, and embedding search into a CLI LLM chatbot mini-app.
+  - Conduct the Week 10–11 API Review covering error handling, safety, and token hygiene.
+  - Clean up code and document setup instructions for reproducibility.
+EOD (End of Day):
+  - Completed LLM chatbot supporting grounded FAQ lookup, structured responses, retries, and graceful offline fallback messages.
+  - Passed Week 10–11 API Review with positive feedback on separation of secrets, retries, and Pydantic validation.
+  - Updated Notion roadmap preparing for Advanced Prompt Engineering.
+Note / Status: Assessment: Week 10–11 API Review (LLM API mastery) completed.
+
+Day 26 | 07 September 2026 (Monday) | Week 12–13 | Prompt Engineering (Advanced)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Compare zero-shot, one-shot, and few-shot prompting techniques on classification and extraction tasks.
+  - Analyze how example diversity, ordering, and label balance affect LLM accuracy.
+  - Build a standardized prompt test dataset with edge cases.
+EOD (End of Day):
+  - Benchmarked zero-shot vs few-shot prompts on noisy text inputs and recorded clear consistency gains from curated examples.
+  - Documented failure modes caused by ambiguous instructions and conflicting exemplars.
+  - Initialized a version-controlled Prompt Library directory in Git.
+Note / Status: Structured baseline created for systematic prompt comparison.
+
+Day 27 | 08 September 2026 (Tuesday) | Week 12–13 | Prompt Engineering (Advanced)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study Chain-of-Thought (CoT) prompting, step-by-step reasoning constraints, and self-consistency checks.
+  - Design concise reasoning templates that keep final outputs machine-parseable.
+  - Test CoT prompts on multi-step logic and data-interpretation problems.
+EOD (End of Day):
+  - Created reusable CoT templates separating internal reasoning steps from final structured answers.
+  - Measured accuracy improvements on multi-constraint reasoning tasks while watching token overhead.
+  - Added guidance on when NOT to over-prompt simple extraction queries.
+Note / Status: Balanced reasoning accuracy against latency and token cost.
+
+Day 28 | 09 September 2026 (Wednesday) | Week 12–13 | Prompt Engineering (Advanced)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build parameterized prompt templates (role, context, constraints, output schema, examples).
+  - Implement anti-hallucination techniques: grounding-only instructions, citation requirements, and explicit 'I don't know' escapes.
+  - Test adversarial and prompt-injection-style user inputs.
+EOD (End of Day):
+  - Engineered a modular Jinja2/f-string prompt template repository with version tags and metadata headers.
+  - Reduced unsupported claims significantly by enforcing source-grounded answers and strict JSON output schemas.
+  - Logged red-team test cases covering instruction overrides and out-of-scope medical/legal queries.
+Note / Status: Hallucination control patterns documented for future RAG and capstone work.
+
+Day 29 | 10 September 2026 (Thursday) | Week 12–13 | Prompt Engineering (Advanced)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build an automated prompt evaluation harness scoring accuracy, format compliance, latency, and refusal correctness.
+  - Run regression comparisons between prompt v1 and v2 templates on the golden test set.
+  - Generate a readable Markdown comparison report.
+EOD (End of Day):
+  - Completed evaluation runner comparing multiple prompt versions side-by-side with pass/fail assertions.
+  - Verified 100% JSON schema compliance after refining negative constraints and output examples.
+  - Captured cost-per-run and latency deltas across prompt iterations.
+Note / Status: Prompt engineering shifted from guesswork to repeatable evaluation.
+
+Day 30 | 11 September 2026 (Friday) | Week 12–13 | Prompt Engineering (Advanced)
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Prepare and present the Week 12–13 Prompt Engineering Case Study (prompt library & evaluation framework).
+  - Incorporate mentor feedback on evaluation edge cases and template versioning.
+  - Preview Week 14–16 LangChain & Orchestration curriculum.
+EOD (End of Day):
+  - Presented prompt library architecture, hallucination guardrails, and automated eval results during case study review.
+  - Archived golden evaluation datasets and prompt changelogs in Notion and Git.
+  - Planned initial LangChain LCEL experiments for next week.
+Note / Status: Assessment: Week 12–13 Case Study (Reliable prompt systems) completed.
+
+Day 31 | 14 September 2026 (Monday) | Week 14–16 | LangChain & Orchestration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Set up LangChain Core and study LCEL (LangChain Expression Language) runnable composition.
+  - Build composable pipelines chaining prompt templates, chat models, and output parsers.
+  - Inspect intermediate payloads using streaming and callback tracing.
+EOD (End of Day):
+  - Implemented multi-step LCEL pipelines using the pipe (|) operator with RunnableParallel and RunnablePassthrough.
+  - Tested token streaming and structured Pydantic output parsers inside LangChain chains.
+  - Compared raw SDK wrappers vs LCEL readability and maintainability.
+Note / Status: Clean orchestration foundation established with LCEL.
+
+Day 32 | 15 September 2026 (Tuesday) | Week 14–16 | LangChain & Orchestration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build custom LangChain @tool functions with clear docstrings and typed Pydantic argument schemas.
+  - Bind tools to chat models and handle tool-call inspection, execution, and error recovery.
+  - Add input validation so invalid tool arguments fail gracefully.
+EOD (End of Day):
+  - Created deterministic helper tools (unit converter, JSON lookup, date/schedule calculator) exposed via tool schemas.
+  - Verified reliable tool selection across multi-intent user prompts.
+  - Added defensive exception wrappers returning structured error strings back to the model loop.
+Note / Status: Deterministic Python tools successfully integrated into LLM workflows.
+
+Day 33 | 16 September 2026 (Wednesday) | Week 14–16 | LangChain & Orchestration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Explore agent execution loops (ReAct-style reasoning + tool calling + observation feedback).
+  - Add guardrails for maximum iterations, recursion limits, and loop detection.
+  - Trace step-by-step agent decisions for debugging.
+EOD (End of Day):
+  - Built a tool-using research/utility agent executing multi-step queries safely within iteration caps.
+  - Debugged a looping prompt edge case by tightening tool descriptions and stop conditions.
+  - Captured verbose execution traces illustrating reasoning-to-action handoffs.
+Note / Status: Practical understanding of when to use deterministic chains vs open-ended agents.
+
+Day 34 | 17 September 2026 (Thursday) | Week 14–16 | LangChain & Orchestration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement conversation memory patterns (sliding window, summary buffer, persistent session store).
+  - Combine memory, LCEL chains, and bound tools into the Agent Workflow Mini Project.
+  - Test multi-turn follow-up queries relying on earlier context.
+EOD (End of Day):
+  - Added session-scoped message history preserving user context without blowing up token limits.
+  - Built end-to-end workflow application supporting follow-up refinement, tool invocation, and structured summaries.
+  - Verified memory isolation across separate user session IDs.
+Note / Status: Mini-project features integrated and tested across multi-turn dialogues.
+
+Day 35 | 18 September 2026 (Friday) | Week 14–16 | LangChain & Orchestration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Refactor LangChain mini-project modules and add README architecture diagram.
+  - Complete Week 14–16 Mini Project demonstration and review with mentor.
+  - Note lessons learned for transitioning to Vector DBs and RAG next week.
+EOD (End of Day):
+  - Demonstrated working LangChain agent workflow application covering LCEL, tools, agents, and memory.
+  - Addressed reviewer suggestions on logging tool latency and keeping prompts cleanly separated from business logic.
+  - Tagged repository release and prepped sample document corpora for RAG experiments.
+Note / Status: Assessment: Week 14–16 Mini Project (AI orchestration skills) completed.
+
+Day 36 | 21 September 2026 (Monday) | Week 17–18 | Vector DBs & RAG Core
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study Retrieval-Augmented Generation (RAG) architecture and why retrieval reduces LLM hallucination.
+  - Implement document loaders and compare chunking strategies (fixed-size, recursive character, semantic/section-aware).
+  - Analyze chunk size and overlap trade-offs on recall and context noise.
+EOD (End of Day):
+  - Built a text-splitting utility testing chunk sizes (300, 500, 800 tokens) and overlaps (50, 100, 150 tokens).
+  - Preserved source metadata (filename, page/section, chunk ID) on every generated chunk for citation tracking.
+  - Documented optimal chunking observations for structured reference documents.
+Note / Status: Metadata-rich chunking pipeline ready for vector indexing.
+
+Day 37 | 22 September 2026 (Tuesday) | Week 17–18 | Vector DBs & RAG Core
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build local vector similarity search using FAISS and persistent storage using ChromaDB.
+  - Generate dense embeddings with sentence-transformers (all-MiniLM-L6-v2).
+  - Benchmark indexing time and top-k query latency.
+EOD (End of Day):
+  - Indexed sample knowledge-base documents in both FAISS and ChromaDB with metadata filtering.
+  - Executed similarity queries validating relevant passage retrieval and exact source attribution.
+  - Recorded persistence/reload behavior and storage footprint differences.
+Note / Status: Working local vector store setup ready for downstream RAG applications.
+
+Day 38 | 23 September 2026 (Wednesday) | Week 17–18 | Vector DBs & RAG Core
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Explore managed vector database concepts using Pinecone (namespaces, metadata filters, index metrics).
+  - Implement hybrid search combining dense vector similarity with sparse keyword/TF-IDF matching.
+  - Compare pure semantic retrieval vs hybrid retrieval on exact-term queries (acronyms, codes, medicine names).
+EOD (End of Day):
+  - Documented Pinecone setup architecture and index configuration best practices alongside local ChromaDB fallback.
+  - Implemented Reciprocal Rank Fusion (RRF) blending dense embeddings and TF-IDF/BM25 scores.
+  - Observed improved recall on exact domain terms and rare proper nouns with hybrid search.
+Note / Status: Hybrid retrieval approach directly informed future HealthAssist AI RAG fallback design.
+
+Day 39 | 24 September 2026 (Thursday) | Week 17–18 | Vector DBs & RAG Core
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Add a reranking step over top-k candidate chunks to boost precision of final prompt context.
+  - Connect retrieval, reranking, and grounded LLM generation into a RAG Document QA system.
+  - Ensure answers cite exact source documents and gracefully abstain when context lacks evidence.
+EOD (End of Day):
+  - Built end-to-end RAG QA system answering questions strictly from retrieved document chunks with inline citations.
+  - Measured top-3 precision improvement after reranking top-12 candidate chunks.
+  - Tested out-of-domain queries to confirm clean abstention instead of fabricated answers.
+Note / Status: RAG Document QA prototype operational with source grounding.
+
+Day 40 | 25 September 2026 (Friday) | Week 17–18 | Vector DBs & RAG Core
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Run Week 17–18 RAG Evaluation using curated query-answer pairs (Hit@K, Recall@K, MRR, citation accuracy).
+  - Document failure cases where chunk splits broke critical context.
+  - Prepare review summary for mentor evaluation.
+EOD (End of Day):
+  - Completed RAG evaluation report comparing fixed vs recursive chunking and dense vs hybrid retrieval.
+  - Verified measurable gains in MRR and Hit@K when adding metadata-aware chunking and hybrid fallback.
+  - Finalized Week 17–18 notes and queued End-to-End RAG Systems architecture planning.
+Note / Status: Assessment: Week 17–18 RAG Evaluation (Search & retrieval engineering) completed.
+
+Day 41 | 28 September 2026 (Monday) | Week 19–20 | End-to-End RAG Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Design an automated document ingestion pipeline handling incremental updates, deduplication, and content hashing.
+  - Support multi-format corpora (Markdown, PDF via PyMuPDF, plain text, JSON records).
+  - Add validation checks to skip empty or corrupted documents.
+EOD (End of Day):
+  - Implemented SHA-256 content hashing to prevent duplicate chunk indexing during re-ingestion runs.
+  - Built unified loader converting mixed file formats into normalized document objects with consistent metadata.
+  - Verified incremental updates re-index only modified or newly added files.
+Note / Status: Idempotent ingestion pipeline established for larger corpora.
+
+Day 42 | 29 September 2026 (Tuesday) | Week 19–20 | End-to-End RAG Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement context window management: token budgeting, dynamic truncation, and deduplication of overlapping chunks.
+  - Add query rewriting/expansion for vague multi-turn user questions.
+  - Ensure system instructions and citations always retain reserved token budget.
+EOD (End of Day):
+  - Built context-assembly utility capping retrieved context strictly within target token limits while preserving highest-ranked passages.
+  - Added conversational query condensation so follow-up questions retrieve relevant documents independently.
+  - Logged context utilization percentages across multi-turn test conversations.
+Note / Status: Eliminated context-overflow errors on long reference queries.
+
+Day 43 | 30 September 2026 (Wednesday) | Week 19–20 | End-to-End RAG Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement caching layers for repeated embeddings and frequent RAG responses.
+  - Add TTL expiration, cache-key normalization, and cache invalidation hooks tied to corpus updates.
+  - Measure latency and API-call savings on repeated benchmark queries.
+EOD (End of Day):
+  - Added disk/in-memory LRU caching for computed embeddings and query results with hit/miss metrics.
+  - Confirmed dramatic latency drop on repeated queries and seamless cache invalidation when corpus hash changes.
+  - Documented privacy boundaries for caching sensitive user-specific data.
+Note / Status: Caching layer cut repeated retrieval overhead cleanly.
+
+========================================================================================
+MONTH: OCTOBER 2026
+========================================================================================
+
+Day 44 | 01 October 2026 (Thursday) | Week 19–20 | End-to-End RAG Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Handle large multi-topic corpora using namespace/collection tagging and pre-retrieval metadata filters.
+  - Test concurrent retrieval requests and fallback behavior if the primary vector backend is unavailable.
+  - Assemble architecture diagrams for the Enterprise RAG System review.
+EOD (End of Day):
+  - Implemented category-scoped filtering separating reference guides, policies, and FAQ datasets cleanly.
+  - Verified automatic fallback to local TF-IDF retrieval when dense embedding backend is toggled offline.
+  - Drafted end-to-end architecture diagram detailing ingestion, caching, retrieval, reranking, and generation layers.
+Note / Status: Enterprise RAG system prepared for architecture review.
+
+Day 45 | 02 October 2026 (Friday) | Week 19–20 | End-to-End RAG Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Present the Week 19–20 Enterprise RAG Architecture Review to mentor Jaspinder Kaur.
+  - Walk through ingestion idempotency, context management, caching, and offline fallback strategies.
+  - Capture design refinements ahead of Agentic AI Systems.
+EOD (End of Day):
+  - Completed Architecture Review covering production RAG trade-offs, latency budgets, and citation integrity.
+  - Incorporated feedback on separating curated knowledge-base ingestion from runtime API serving.
+  - Archived architecture notes and drafted multi-agent concepts for Week 21.
+Note / Status: Assessment: Week 19–20 Architecture Review (Production RAG systems) completed.
+
+Day 46 | 05 October 2026 (Monday) | Week 21 | Agentic AI Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study single-agent vs multi-agent orchestration patterns (supervisor, router, sequential graph, parallel fan-out).
+  - Explore LangGraph state graphs (StateGraph, typed state schemas, nodes, conditional edges).
+  - Sketch a sample multi-agent workflow separating intake, analysis, retrieval, and synthesis.
+EOD (End of Day):
+  - Built initial LangGraph state machine routing queries dynamically via conditional edges.
+  - Compared implicit agent loops vs explicit state graphs for predictability, debuggability, and safety compliance.
+  - Documented why deterministic routing nodes are critical for high-stakes domains like healthcare.
+Note / Status: Adopted explicit graph orchestration as preferred pattern for complex AI apps.
+
+Day 47 | 06 October 2026 (Tuesday) | Week 21 | Agentic AI Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement planning and task-delegation nodes assigning specialized subtasks to focused worker agents.
+  - Use narrow Pydantic state contracts between nodes so each agent reads/writes only its required fields.
+  - Add execution logging capturing active node name and transition duration.
+EOD (End of Day):
+  - Created supervisor-worker prototype delegating research, validation, and formatting subtasks cleanly.
+  - Enforced typed state updates preventing accidental field overwrites across sibling agents.
+  - Printed clean node-by-node execution traces verifying deterministic completion order.
+Note / Status: Role-specialized agents improved clarity and output consistency.
+
+Day 48 | 07 October 2026 (Wednesday) | Week 21 | Agentic AI Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Design short-term working memory and long-term persistent memory hooks for multi-agent workflows.
+  - Implement short-circuit conditional exits when critical safety flags or stop criteria trigger.
+  - Test fault isolation if one non-critical worker node times out.
+EOD (End of Day):
+  - Built graph short-circuit path bypassing downstream generation immediately when a critical flag is raised.
+  - Added graceful degradation so secondary agent failures record warnings instead of crashing the whole workflow.
+  - Verified state snapshots remain inspectable for auditing and debugging.
+Note / Status: Safety-first short-circuit pattern ready for capstone triage pipeline.
+
+Day 49 | 08 October 2026 (Thursday) | Week 21 | Agentic AI Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Assemble the Multi-Agent Automation System demo integrating retrieval, planning, delegation, and structured reporting.
+  - Run end-to-end test scenarios covering normal requests, ambiguous inputs, and urgent short-circuit triggers.
+  - Prepare design review slides detailing state transitions and failure modes.
+EOD (End of Day):
+  - Completed multi-agent workflow executing end-to-end with verified conditional branching and traceable state logs.
+  - Validated edge-case routing ensuring ambiguous requests loop back for clarification safely.
+  - Finalized visual state-graph diagram for the Week 21 Design Review.
+Note / Status: Multi-agent demo stable and well-instrumented.
+
+Day 50 | 09 October 2026 (Friday) | Week 21 | Agentic AI Systems
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Conduct the Week 21 Design Review for Agentic AI Systems.
+  - Gather mentor feedback on keeping critical logic deterministic instead of delegating safety checks to LLMs.
+  - Outline AI evaluation and reliability metrics for Week 22–23.
+EOD (End of Day):
+  - Completed Design Review with approval to reuse the LangGraph supervisor + short-circuit pattern for the final capstone.
+  - Documented key principle: deterministic code for safety/rules, LLMs for synthesis and adaptive questioning.
+  - Logged action items to build automated evaluation suites next week.
+Note / Status: Assessment: Week 21 Design Review (Agent-based AI design) completed.
+
+Day 51 | 12 October 2026 (Monday) | Week 22–23 | AI Evaluation & Reliability
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Design prompt evaluation suites measuring schema compliance, accuracy, consistency, and refusal behavior.
+  - Implement deterministic assertion checks alongside LLM-as-a-judge rubric experiments.
+  - Separate golden test cases from development examples to prevent overfitting.
+EOD (End of Day):
+  - Built automated prompt-eval runner emitting JSON and summary-table scorecards.
+  - Added strict checks catching missing citations, malformed JSON, and policy-violating outputs.
+  - Tracked baseline pass rates across prompt revisions.
+Note / Status: Objective regression checks in place for prompt changes.
+
+Day 52 | 13 October 2026 (Tuesday) | Week 22–23 | AI Evaluation & Reliability
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build RAG evaluation scripts measuring Hit@K, Mean Reciprocal Rank (MRR), faithfulness, and context relevance.
+  - Analyze retrieval misses to distinguish chunking issues vs query-phrasing mismatches.
+  - Export evaluation CSVs for trend comparison.
+EOD (End of Day):
+  - Implemented automated Hit@K and MRR computation over labeled query-document pairs.
+  - Visualized rank distribution showing most relevant passages appearing in top-1 to top-3 positions.
+  - Flagged low-scoring queries for future corpus expansion and alias keyword support.
+Note / Status: Reusable RAG evaluator built for capstone benchmarking.
+
+Day 53 | 14 October 2026 (Wednesday) | Week 22–23 | AI Evaluation & Reliability
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement observability and monitoring: per-request latency timers, error rates, token counts, and fallback triggers.
+  - Design structured JSON audit logging with request correlation IDs.
+  - Explore tamper-evident logging concepts (SHA-256 hash chaining).
+EOD (End of Day):
+  - Added timing middleware and structured JSON event logs tracking p50/p95 latencies and fallback frequency.
+  - Prototyped a SHA-256 hash-chained audit record utility ensuring edits to prior log rows are detectable.
+  - Verified clean separation between operational telemetry and sensitive user payloads.
+Note / Status: Hash-chained audit concept directly shaped HealthAssist AI's compliance design.
+
+Day 54 | 15 October 2026 (Thursday) | Week 22–23 | AI Evaluation & Reliability
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Design Human-in-the-Loop (HITL) review workflows for high-uncertainty or flagged AI outputs.
+  - Build an AI Reliability Dashboard prototype summarizing eval metrics, latency trends, and pending review flags.
+  - Test end-to-end reviewer approval/rejection state transitions.
+EOD (End of Day):
+  - Implemented review-queue schema supporting pending, approved, and flagged-with-notes states.
+  - Built lightweight reliability dashboard displaying prompt pass rates, RAG Hit@K/MRR, and fallback counts.
+  - Simulated reviewer interventions verifying audit timestamps and reviewer identity tracking.
+Note / Status: HITL review workflow validated as a safeguard for trustworthy AI systems.
+
+Day 55 | 16 October 2026 (Friday) | Week 22–23 | AI Evaluation & Reliability
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Finalize the Week 22–23 Case Study covering prompt eval, RAG eval, monitoring, and HITL controls.
+  - Present reliability dashboard findings and hash-chain audit prototype during review.
+  - Prepare backend API requirements for Week 24 FastAPI module.
+EOD (End of Day):
+  - Completed AI Evaluation & Reliability Case Study review with strong feedback on combining deterministic assertions with HITL escalation.
+  - Saved benchmark templates and reliability checklist inside Notion for reuse in the final capstone.
+  - Outlined REST endpoint contracts ahead of FastAPI backend development.
+Note / Status: Assessment: Week 22–23 Case Study (Trustworthy AI systems) completed.
+
+Day 56 | 19 October 2026 (Monday) | Week 24 | Backend APIs for AI
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Set up FastAPI project structure with routers, services, schemas, and SQLAlchemy database configuration.
+  - Define Pydantic v2 request/response models with strict validation constraints and error messages.
+  - Verify interactive OpenAPI/Swagger documentation generation.
+EOD (End of Day):
+  - Scaffolded modular FastAPI backend exposing health, auth, and AI inference endpoints.
+  - Added Pydantic v2 validators enforcing typed bounds, enum values, and clean 422 error payloads.
+  - Tested endpoints via Swagger UI and automated TestClient checks.
+Note / Status: Clean layered FastAPI architecture ready for auth and security hardening.
+
+Day 57 | 20 October 2026 (Tuesday) | Week 24 | Backend APIs for AI
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement authentication and authorization: bcrypt password hashing, JWT access tokens, expiry handling, and role-based access control.
+  - Explore field-level encryption using cryptography.fernet for sensitive user attributes.
+  - Add account lockout protection after repeated failed login attempts.
+EOD (End of Day):
+  - Built signup/login endpoints storing only salted bcrypt hashes and issuing time-limited JWT tokens.
+  - Implemented role-gating dependencies separating standard user routes from reviewer/admin routes.
+  - Tested Fernet encrypt/decrypt helpers and lockout reset behavior with pytest.
+Note / Status: Enterprise-grade auth and encryption building blocks verified.
+
+Day 58 | 21 October 2026 (Wednesday) | Week 24 | Backend APIs for AI
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Add API protection middleware: rate limiting, CORS policies, and security HTTP headers.
+  - Implement consistent exception handlers avoiding leaking internal tracebacks to API clients.
+  - Configure structured request logging with correlation IDs.
+EOD (End of Day):
+  - Added per-IP/user rate limiting returning HTTP 429 cleanly on burst traffic.
+  - Configured restrictive CORS settings and standard security headers (X-Content-Type-Options, X-Frame-Options, etc.).
+  - Verified clean JSON error formats across unauthorized, forbidden, not-found, and validation failures.
+Note / Status: API surface hardened against common misuse patterns.
+
+Day 59 | 22 October 2026 (Thursday) | Week 24 | Backend APIs for AI
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement FastAPI BackgroundTasks for asynchronous heavy operations (report generation, indexing, email/audit dispatch).
+  - Add file upload validation (extension allowlist, MIME checks, max size limits).
+  - Write automated pytest suite covering auth, rate limiting, and background job execution.
+EOD (End of Day):
+  - Offloaded non-blocking post-processing jobs to background workers keeping request latency responsive.
+  - Added safe upload handling rejecting oversized or unsupported file types before parsing.
+  - Confirmed all backend service tests pass cleanly in the virtual environment.
+Note / Status: AI backend service feature-complete ahead of practical evaluation.
+
+Day 60 | 23 October 2026 (Friday) | Week 24 | Backend APIs for AI
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Complete Week 24 FastAPI Practical Test demonstrating auth, Pydantic v2 validation, rate limiting, and background jobs.
+  - Review mentor comments on database migrations and secret rotation hygiene.
+  - Plan frontend frameworks and capstone project kickoff for Week 25.
+EOD (End of Day):
+  - Passed Week 24 Practical Test with clean API contracts and automated test coverage.
+  - Documented deployment environment variables and secret management notes.
+  - Scoped final capstone project concept: HealthAssist AI (clinical decision-support, lab OCR, RAG, multi-agent pipeline, medication safety, and clinician portal).
+Note / Status: Assessment: Week 24 Practical Test (AI backend engineering) completed.
+
+Day 61 | 26 October 2026 (Monday) | Week 25 | Frontend for AI Apps
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build quick AI demo prototypes using Streamlit and Gradio connected to FastAPI endpoints.
+  - Compare rapid prototyping tools (Streamlit/Gradio) vs full React + Vite SPA for production UX and state control.
+  - Finalize HealthAssist AI feature scope and screen map.
+EOD (End of Day):
+  - Created working Streamlit and Gradio UI demos supporting text input, file upload, and live API responses.
+  - Selected React 18 + Vite + React Router DOM for the HealthAssist AI capstone to support multi-screen clinical workflows, encryption-safe sessions, and clean responsive design.
+  - Finalized screen map covering Auth, Profile, Symptom Intake, Lab Upload, Report Summary, Diet Plan, Price Comparison, Emergency Triage, and Clinician Portal.
+Note / Status: Frontend stack decision locked in for the capstone.
+
+Day 62 | 27 October 2026 (Tuesday) | Week 25 | Frontend for AI Apps & Capstone Kickoff
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Initialize the health-assistant-ai GitHub repository with MIT license, backend/frontend scaffolding, and documentation.
+  - Commit initial full-stack project architecture integrating FastAPI backend and React 18 / Vite frontend.
+  - Verify local build scripts (setup.bat, start.bat, dev.bat) and .env.example setup.
+EOD (End of Day):
+  - Created initial Git commit on health-assistant-ai: 'Initial commit: HealthAssist AI full-stack application with MIT license and comprehensive documentation'.
+  - Wired core API client utilities, routing layout, medical disclaimer banners, and initial environment configuration.
+  - Confirmed both FastAPI backend and Vite dev server launch cleanly on localhost.
+Note / Status: Milestone: Initial Git commit of HealthAssist AI (2026-10-27).
+
+Day 63 | 28 October 2026 (Wednesday) | Week 25 | Frontend for AI Apps
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build responsive React UI screens for login/signup, encrypted patient profile management, and allergy/medication lists.
+  - Handle JWT token persistence, loading indicators, and user-friendly API error states.
+  - Apply consistent visual hierarchy, typography, and accessible form labels.
+EOD (End of Day):
+  - Implemented patient onboarding and profile forms capturing demographics, chronic conditions, allergies, current medications, and emergency contacts.
+  - Added guarded routes redirecting unauthenticated users and surfacing inline validation errors.
+  - Verified form state persistence against FastAPI profile endpoints.
+Note / Status: Core patient profile UX operational end-to-end.
+
+Day 64 | 29 October 2026 (Thursday) | Week 25 | Frontend for AI Apps
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build interactive symptom intake and lab-report upload UI with drag-and-drop file previews and progress feedback.
+  - Integrate adaptive follow-up question cards rendering 1–3 dynamic questions per turn.
+  - Design clean emergency red-flag warning screen with direct 112/108 call actions.
+EOD (End of Day):
+  - Connected symptom intake wizard and lab-report uploader to live backend routes with clear spinner/error feedback.
+  - Implemented high-visibility emergency triage screen displaying immediate first-aid guidance when danger signs trigger.
+  - Tested responsive rendering across desktop and narrow viewport widths.
+Note / Status: Critical user intake flows wired cleanly to backend APIs.
+
+Day 65 | 30 October 2026 (Friday) | Week 25 | Frontend for AI Apps
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Conduct the Week 25 AI Web UI Demo covering Streamlit/Gradio prototypes and the HealthAssist AI React frontend.
+  - Gather UI/UX feedback from mentor Jaspinder Kaur on readability of medical disclaimers and lab biomarker flags.
+  - Plan Week 26 capstone sprint focusing on core AI, OCR, and RAG integration.
+EOD (End of Day):
+  - Completed Week 25 Demo showcasing interactive AI web UI flows and API integration.
+  - Noted visual improvements for color-coding Low/Normal/High/Critical biomarkers and simplifying navigation steps.
+  - Organized Week 26 capstone backlog into 4 sprints: AI/RAG core, Multi-Agent & Guardrails, Integrations/Security, and Testing/Viva.
+Note / Status: Assessment: Week 25 Demo (AI product UI skills) completed.
+
+========================================================================================
+MONTH: NOVEMBER 2026
+========================================================================================
+
+Day 66 | 02 November 2026 (Monday) | Week 26 | Capstone — Core AI & RAG Integration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Harden Fernet field-level encryption for patient profile fields in HealthAssist AI SQLite/SQLAlchemy storage.
+  - Implement adaptive multi-turn symptom intake powered by Gemini/Groq APIs with Pydantic-validated question schemas.
+  - Add deterministic offline fallback questioning when LLM APIs are unreachable.
+EOD (End of Day):
+  - Verified sensitive profile fields (conditions, allergies, medications, contacts) are encrypted at rest and decrypted only in authenticated contexts.
+  - Completed dynamic follow-up engine returning 1–3 focused clinical intake questions per turn.
+  - Tested offline mode confirming intake continues cleanly without crashing when API keys are omitted.
+Note / Status: Adaptive intake engine robust under both online and offline conditions.
+
+Day 67 | 03 November 2026 (Tuesday) | Week 26 | Capstone — Core AI & RAG Integration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build multi-stage lab report parsing pipeline combining PyMuPDF text extraction, Tesseract OCR, and Gemini Vision fallback.
+  - Normalize extracted biomarker names, numeric values, and measurement units.
+  - Design deterministic reference-range comparison logic (Low, Normal, High, Critical).
+EOD (End of Day):
+  - Implemented PDF and image OCR ingestion extracting biomarkers such as Hemoglobin, Platelets, TSH, WBC, and glucose values.
+  - Kept biomarker range flagging strictly deterministic in Python code rather than relying on LLM math.
+  - Verified extraction cleanly flags critical values for upstream triage awareness.
+Note / Status: Lab parsing pipeline accurate on digital PDFs and scanned report images.
+
+Day 68 | 04 November 2026 (Wednesday) | Week 26 | Capstone — Core AI & RAG Integration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Curate and structure 101 medical reference documents inside the knowledge_base directory.
+  - Index curated references into ChromaDB using all-MiniLM-L6-v2 embeddings with source metadata.
+  - Wire TF-IDF retrieval fallback ensuring RAG remains functional without dense vector dependencies.
+EOD (End of Day):
+  - Built reproducible ingestion script populating ChromaDB across all 101 medical reference entries.
+  - Connected Knowledge Agent to return top-ranked evidence snippets with exact source attribution.
+  - Verified TF-IDF fallback triggers automatically whenever ChromaDB/embeddings are unavailable.
+Note / Status: Grounded medical RAG knowledge base operational.
+
+Day 69 | 05 November 2026 (Thursday) | Week 26 | Capstone — Core AI & RAG Integration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Test lab-report extraction accuracy across 12 representative sample lab reports (PDFs & images).
+  - Benchmark RAG retrieval quality (Hit@6 and Mean Reciprocal Rank) over clinical test queries.
+  - Fix minor unit-parsing edge cases discovered during testing.
+EOD (End of Day):
+  - Achieved 12/12 lab extraction accuracy on curated test reports covering common CBC, thyroid, and metabolic panels.
+  - Measured strong RAG retrieval quality (Hit@6, MRR 0.938) with relevant clinical references surfacing consistently.
+  - Logged minor regex tuning improvements for scanned table formatting.
+Note / Status: Core RAG and OCR milestones validated quantitatively.
+
+Day 70 | 06 November 2026 (Friday) | Week 26 | Capstone — Core AI & RAG Integration
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Review encrypted storage, adaptive intake, OCR, and RAG integration together as a unified pipeline.
+  - Share weekly progress demo with mentor Jaspinder Kaur.
+  - Plan next week's LangGraph multi-agent orchestration and medication safety integration.
+EOD (End of Day):
+  - Demonstrated end-to-end flow from encrypted profile creation through symptom intake, lab OCR flagging, and RAG evidence retrieval.
+  - Addressed feedback to surface clear source labels next to every medical explanation snippet.
+  - Prepared state-graph contracts for the multi-agent orchestration sprint.
+Note / Status: Sprint 1 of Capstone complete and reviewed.
+
+Day 71 | 09 November 2026 (Monday) | Week 26 | Capstone — Multi-Agent Pipeline & Guardrails
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement the LangGraph multi-agent pipeline coordinating Symptom, Report, Knowledge, Orchestrator, Risk, Medication, and Diet agents.
+  - Enforce emergency short-circuiting so red-flag symptoms (chest pain, stroke signs, severe dyspnea) bypass normal synthesis immediately.
+  - Validate inter-agent outputs with Pydantic v2 schemas.
+EOD (End of Day):
+  - Wired all specialized agents into a single typed LangGraph workflow with deterministic emergency short-circuit routing.
+  - Verified critical lab values and red-flag symptom inputs immediately trigger the emergency triage response (112 / 108 guidance).
+  - Confirmed 8/8 schema compliance on structured agent state payloads.
+Note / Status: Multi-agent orchestration running end-to-end with safety short-circuiting.
+
+Day 72 | 10 November 2026 (Tuesday) | Week 26 | Capstone — Multi-Agent Pipeline & Documentation
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement deterministic medication safety checks (allergy conflicts, contraindications, drug-drug interactions) using curated clinical databases.
+  - Generate automated daily medication dosing timetable aligned to meal timings.
+  - Update README.md with author profile links (Portfolio, GitHub, LinkedIn) and clearer documentation.
+EOD (End of Day):
+  - Built Medication Agent safety layer executing allergy and interaction validation deterministically in Python before displaying recommendations.
+  - Committed README update (docs: add author profile link to README) to health-assistant-ai repository.
+  - Verified unsafe medications are explicitly blocked and flagged with plain-language explanations.
+Note / Status: Milestone: README author links updated on GitHub (2026-11-10); medication safety verified.
+
+Day 73 | 11 November 2026 (Wednesday) | Week 26 | Capstone — Multi-Agent Pipeline & Guardrails
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build the personalized 7-day Diet Agent supporting Indian Vegetarian and Non-Vegetarian meal plans respecting allergies and chronic conditions.
+  - Add a no-medication / natural remedy support option for mild non-urgent symptom cases.
+  - Render clear meal cards and daily schedule views in React.
+EOD (End of Day):
+  - Implemented allergy-safe 7-day dietary plan generator avoiding restricted ingredients deterministically.
+  - Connected diet plan and mild-symptom natural-care toggle into the unified Health Report UI.
+  - Verified allergen exclusion across test profiles (lactose, gluten, nuts, shellfish).
+Note / Status: Personalized nutrition and safe non-pharmacological guidance integrated.
+
+Day 74 | 12 November 2026 (Thursday) | Week 26 | Capstone — Multi-Agent Pipeline & Guardrails
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement pharmacy price comparison module retrieving per-tablet comparative pricing across PharmEasy, Netmeds, Tata 1mg, and Apollo.
+  - Build graceful fallback caching and UI table highlighting lowest-cost option cleanly.
+  - Verify pricing match accuracy against sample medication queries.
+EOD (End of Day):
+  - Integrated four-site pharmacy comparison table inside the Health Report view with normalized per-tablet unit pricing.
+  - Verified 3/3 pricing match accuracy across core benchmark medicine lookups.
+  - Added clear disclaimer noting online prices fluctuate and require prescription verification.
+Note / Status: Price transparency feature completed and validated.
+
+Day 75 | 13 November 2026 (Friday) | Week 26 | Capstone — Multi-Agent Pipeline & Guardrails
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Run full dry-run of the 8-node LangGraph workflow across mild, moderate, allergy-conflicting, and emergency patient scenarios.
+  - Update Notion capstone log and share end-to-end demo recording with mentor.
+  - Prepare Week 16 integration, audit trail, Docker, and system-design tasks.
+EOD (End of Day):
+  - Confirmed 5/5 urgent-case recall triggering emergency short-circuiting immediately without hallucinated reassurance.
+  - Reviewed generated reports for clarity, tone, and prominent medical disclaimers.
+  - Documented remaining hardening tasks for Clinician Portal, PDF export, and deployment setup.
+Note / Status: Sprint 2 of Capstone complete; all core AI agents integrated.
+
+Day 76 | 16 November 2026 (Monday) | Week 26 | Integrations, Deployment & System Design
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Build the role-gated Clinician Review Portal (HITL) enabling authorized clinicians to inspect flagged reports and record review notes.
+  - Implement SHA-256 hash-chained audit trail recording critical triage, report, and clinician-review events.
+  - Verify unauthorized patient accounts cannot access clinician endpoints.
+EOD (End of Day):
+  - Implemented Clinician Review Portal screens and role-protected FastAPI endpoints.
+  - Integrated SHA-256 hash chaining linking every audit entry to the previous hash for tamper evidence.
+  - Added verification helper checking full chain integrity end-to-end.
+Note / Status: HITL portal and tamper-evident audit logging operational.
+
+Day 77 | 17 November 2026 (Tuesday) | Week 26 | Integrations, Deployment & System Design
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Implement downloadable Clinical Summary PDF export using ReportLab.
+  - Include patient profile summary, flagged lab biomarkers, risk tier, medication safety table, 7-day diet overview, and physician disclaimer.
+  - Test PDF generation layout across long and short report payloads.
+EOD (End of Day):
+  - Built ReportLab PDF generator producing clean, printable clinical summary reports for physician visits.
+  - Fixed minor table-wrapping overflow on multi-page biomarker and medication schedules.
+  - Verified downloads work seamlessly through the React frontend.
+Note / Status: Exportable clinical PDF feature polished and verified.
+
+Day 78 | 18 November 2026 (Wednesday) | Week 26 | Integrations, Deployment & System Design
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Explore external integration patterns from TOC Week 26: Notion API webhooks and WhatsApp bot messaging flow concepts.
+  - Design clean webhook/adapter interfaces documenting how HealthAssist AI reminders could sync with WhatsApp/Notion.
+  - Review data-privacy boundaries before transmitting health data to external messaging services.
+EOD (End of Day):
+  - Documented webhook integration blueprints for daily medication reminders via WhatsApp bots and structured Notion summaries.
+  - Built mock payload formatter demonstrating sanitized non-PHI reminder notifications.
+  - Added privacy checklist restricting external channels to minimal non-sensitive reminder text.
+Note / Status: Integration architecture completed while preserving patient privacy constraints.
+
+Day 79 | 19 November 2026 (Thursday) | Week 26 | Integrations, Deployment & System Design
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Study Docker containerization basics (multi-stage builds, Dockerfile, .dockerignore, environment injection) and AWS basics (EC2/ECS, S3, IAM, CloudWatch).
+  - Draft production AI system design document covering scalability, caching, secrets, backups, and failure recovery.
+  - Check repository cleanliness and environment documentation.
+EOD (End of Day):
+  - Reviewed containerization flow separating React static build assets from the Python/FastAPI API server.
+  - Created AWS deployment blueprint covering IAM least-privilege roles, environment secrets, HTTPS termination, and log monitoring.
+  - Completed AI System Design summary mapping single-node demo architecture to production-ready deployment.
+Note / Status: Deployment and cloud system design knowledge consolidated.
+
+Day 80 | 20 November 2026 (Friday) | Week 26 | Integrations, Deployment & System Design
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Walk through full HealthAssist AI architecture, Clinician Portal, PDF export, and system-design trade-offs with mentor Jaspinder Kaur.
+  - Check open issues, lint warnings, and frontend build output.
+  - Plan final week of automated testing, benchmarking, and report compilation.
+EOD (End of Day):
+  - Confirmed clean production npm run build for frontend and zero broken backend imports.
+  - Captured mentor suggestions on final evaluation metrics table and viva presentation talking points.
+  - Scheduled comprehensive QA and latency benchmarking for Week 17.
+Note / Status: Sprint 3 of Capstone complete; ready for testing and hardening.
+
+Day 81 | 23 November 2026 (Monday) | Week 26 | Capstone Testing & Hardening
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Execute full backend pytest test suite covering auth, encryption, triage, lab OCR, RAG, medication guardrails, and audit trail.
+  - Fix any flaky assertions, edge cases, or deprecation warnings.
+  - Verify clean behavior when optional external OCR/API credentials are absent.
+EOD (End of Day):
+  - Ran full backend test suite achieving 30/31 pytest checks passing (1 skipped).
+  - Confirmed deterministic safety tests (allergy conflicts, red-flag detection, lab range flags) pass reliably every run.
+  - Verified clean offline/fallback test execution paths.
+Note / Status: High automated regression confidence verified across backend modules.
+
+Day 82 | 24 November 2026 (Tuesday) | Week 26 | Capstone Testing & Hardening
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Consolidate end-to-end AI evaluation benchmarks across all six core objectives.
+  - Re-verify lab extraction (12/12), RAG Hit@6 / MRR (0.938), Pydantic schema compliance (8/8), urgent-case recall (5/5), and pharmacy pricing match (3/3).
+  - Record exact verification metrics for inclusion in the final training report abstract.
+EOD (End of Day):
+  - Validated and logged all quantitative benchmark metrics inside evaluation tables and report drafts.
+  - Double-checked reproducibility scripts so examiners can verify results cleanly.
+  - Confirmed medical disclaimer banners appear prominently across entry, report, and PDF screens.
+Note / Status: Quantitative verification matrix complete for final report and viva.
+
+Day 83 | 25 November 2026 (Wednesday) | Week 26 | Capstone Testing & Hardening
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Benchmark backend API latency across core endpoints and inspect all 13 verified UI screens.
+  - Verify responsive layout, keyboard accessibility, empty states, and error recovery banners.
+  - Fix any subtle visual spacing or loading-state inconsistencies.
+EOD (End of Day):
+  - Measured 197–217 ms median backend latency across verified application routes.
+  - Completed walkthrough of all 13 verified screens confirming smooth navigation, readable biomarker badges, and clean PDF export.
+  - Polished minor CSS alignment details on mobile-width tables.
+Note / Status: UI polish and latency benchmarking signed off.
+
+Day 84 | 26 November 2026 (Thursday) | Week 26 | Capstone Testing & Hardening
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Verify clean repository hygiene: secrets excluded, .env.example accurate, SETUP_GUIDE.md complete, and MIT license present.
+  - Design project summary poster and QR code assets linking to the GitHub repository.
+  - Begin assembling the structured six-month industrial training report.
+EOD (End of Day):
+  - Audited Git status and confirmed no API keys, .env files, or sensitive local artifacts are tracked.
+  - Finalized HealthAssist_AI_Poster.jpg, HealthAssist_AI_QR.png, and SETUP_GUIDE.md walkthrough.
+  - Drafted report front matter, abstract, acknowledgement, and system architecture chapters.
+Note / Status: Presentation collateral and repository documentation finalized.
+
+Day 85 | 27 November 2026 (Friday) | Week 26 | Capstone Testing & Hardening
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Finish compiling the full six-month industrial training report PDF including architecture diagrams, screenshots, and benchmark tables.
+  - Cross-check all facts, citations, roll numbers, mentor/PM names, and training dates (02 August 2026 – 02 December 2026).
+  - Submit draft report PDF to mentor Jaspinder Kaur for pre-viva review.
+EOD (End of Day):
+  - Compiled and formatted complete B.Tech CSE industrial training report for Guru Nanak Dev Engineering College, Ludhiana.
+  - Verified all screenshot captions, evaluation tables, and bibliography references render sharply in PDF output.
+  - Queued mock viva practice and live demo rehearsal for next week.
+Note / Status: Draft report submitted for final review ahead of Dec 2 completion.
+
+Day 86 | 30 November 2026 (Monday) | Week 26 | Final Demo Preparation & Report Closure
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Incorporate final mentor formatting edits into the training report PDF (including compact under-2MB copy).
+  - Prepare final capstone slide deck covering problem statement, architecture, safety-by-design, evaluation metrics, and live demo script.
+  - Verify live demo environment, sample lab report PDFs, and offline fallback readiness.
+EOD (End of Day):
+  - Finalized submission-ready training report PDFs with updated table ordering, page numbering, and abstract.
+  - Completed concise viva presentation deck highlighting the 8-node LangGraph pipeline, RAG Hit@6 (MRR 0.938), deterministic safety guardrails, and live pharmacy comparison.
+  - Verified sample patient personas and lab reports run smoothly on localhost without hiccups.
+Note / Status: All presentation and submission materials ready for mock viva.
+
+========================================================================================
+MONTH: DECEMBER 2026
+========================================================================================
+
+Day 87 | 01 December 2026 (Tuesday) | Week 26 | Mock Viva & Demo Rehearsal
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Conduct full end-to-end live demo rehearsal and mock viva Q&A with mentor Jaspinder Kaur.
+  - Practice defending technical trade-offs: deterministic guardrails vs LLM reasoning, ChromaDB + TF-IDF fallback, Fernet encryption, SHA-256 audit chaining, and React/FastAPI separation.
+  - Double-check all GitHub links, Medium blog URLs, and daily diary records.
+EOD (End of Day):
+  - Completed timed demo rehearsal and mock viva covering RAG evaluation, LangGraph short-circuiting, OCR error handling, and security hardening.
+  - Refined answers on scalability, Docker/AWS deployment path, and clinical non-diagnostic disclaimer scope.
+  - Verified backup demo recording and print-ready report/poster copies.
+Note / Status: Fully prepared for final capstone demo and viva voce.
+
+Day 88 | 02 December 2026 (Wednesday) | Week 26 | Final Capstone Demo, Viva & Training Completion
+----------------------------------------------------------------------------------------
+SOD (Start of Day):
+  - Deliver the final HealthAssist AI Capstone Demo and Viva to Project Manager / Managing Director Inderpal Singh and mentor Jaspinder Kaur at NetSquare Softwares Pvt. Ltd.
+  - Complete repository handover, final training documentation verification, and internship exit formalities.
+  - Collect official Internship Completion Certificate and wrap up daily training log.
+EOD (End of Day):
+  - Successfully completed Final Demo + Viva demonstrating HealthAssist AI end-to-end (adaptive triage, OCR biomarker flagging, ChromaDB RAG, LangGraph multi-agent pipeline, medication safety, 7-day diet plan, pharmacy pricing, Clinician Portal, PDF export, and 30/31 pytest checks).
+  - Received positive evaluation on Senior AI Engineer readiness, safety-by-design architecture, and documentation quality.
+  - Received official Internship Completion Certificate (NSS/HR/OFF/190) from NetSquare Softwares Pvt. Ltd. certifying six-month training from 02 August 2026 to 02 December 2026.
+Note / Status: Assessment: Final Demo + Viva completed. Six-month industrial training concluded successfully.
+
+========================================================================================
+END OF DAILY DIARY — TOTAL WORKING DAYS LOGGED: 88 (03 AUG 2026 – 02 DEC 2026)
+All Saturdays and Sundays excluded.
+========================================================================================
