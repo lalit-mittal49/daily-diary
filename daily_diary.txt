@@ -2,11 +2,11 @@ Day 1 | 03 August 2026 (Monday)
 SOD:
 - Attend onboarding and learn company rules and daily reporting.
 - Set up Slack, Notion, and GitHub accounts.
-- Review the 7 Python blogs already posted on Medium in July.
+- Review the training plan and note topics for upcoming blogs.
 EOD:
 - Completed onboarding and learned the training plan.
 - Posted my intro on Slack and created my Notion daily log.
-- Saved links to my July Medium blogs for reference.
+- Listed beginner Python and AI topics for Medium blogs and LinkedIn posts.
 
 Day 2 | 04 August 2026 (Tuesday)
 SOD:
@@ -30,11 +30,11 @@ EOD:
 
 Day 4 | 06 August 2026 (Thursday)
 SOD:
-- Revise Python basics, functions, and file handling from my July blogs.
+- Revise Python basics, variables, loops, and conditions.
 - Check blog formatting tips for clear writing.
 - Prepare for the Week 1 quiz and practical check.
 EOD:
-- Practiced functions, lists, CSV, and JSON file reading.
+- Practiced simple Python programs and control flow.
 - Noted simple rules for writing easy-to-read tech blogs.
 - Made a short cheat sheet for Git and Python setup.
 
@@ -42,21 +42,21 @@ Day 5 | 07 August 2026 (Friday)
 SOD:
 - Complete the Week 1 onboarding quiz and practical task.
 - Review mentor feedback on my GitHub and Notion setup.
-- Check the plan for Python Project Foundations next week.
+- Publish my first beginner Python blog on Medium.
 EOD:
 - Finished the Week 1 quiz and practical check.
 - Updated my repo structure based on mentor feedback.
-- Ready to start Python projects on Monday.
+- Published Medium blog 'Python as a beginner...': https://medium.com/@Lalit-Mittal/python-as-a-beginner-0a5dfdc63893
 
 Day 6 | 10 August 2026 (Monday)
 SOD:
 - Learn how to make command-line (CLI) tools in Python.
 - Plan a simple script that sorts files into folders.
-- Break the code into small, clear functions.
+- Finish and post my Git and GitHub blog on Medium.
 EOD:
 - Built a CLI file organizer with a test/preview mode.
 - Cleaned up the code using easy-to-read functions.
-- Tested it on sample text, CSV, and image files.
+- Published Medium blog 'Git and GitHub': https://medium.com/@Lalit-Mittal/git-and-github-6dd007af7e57
 
 Day 7 | 11 August 2026 (Tuesday)
 SOD:
@@ -92,21 +92,23 @@ Day 10 | 14 August 2026 (Friday)
 SOD:
 - Finish the CLI tool and API consumer mini project.
 - Complete the Week 2-4 quiz and practical test.
-- Read mentor feedback on code quality.
+- Publish my Python functions blog and share my beginner Python post on LinkedIn.
 EOD:
 - Completed the Python Foundations project with a README.
 - Passed the quiz and practical test on CLI, files, OOP, and APIs.
-- Noted tips to write cleaner code going forward.
+- Published Medium blog 'Mastering Python Functions': https://medium.com/@Lalit-Mittal/mastering-python-functions-032225435736
+- Shared LinkedIn post for 'Python as a beginner...': https://www.linkedin.com/feed/update/urn:li:activity:7482659565419909120/
 
 Day 11 | 17 August 2026 (Monday)
 SOD:
 - Learn the difference between threading, multiprocessing, and asyncio.
-- Check which tasks are slow due to waiting vs heavy CPU work.
 - Write a small test comparing normal and async requests.
+- Publish my file handling blog and share my functions blog on LinkedIn.
 EOD:
 - Built an async script to fetch multiple links at once.
 - Saw much faster results compared to running one by one.
-- Wrote short notes on when to use asyncio.
+- Published Medium blog 'Python File Handling: A Simple Guide for Beginners': https://medium.com/@Lalit-Mittal/python-file-handling-%E3%85%A4-%E3%85%A4-%E3%85%A4-%E3%85%A4%E3%85%A4%E3%85%A4-a-simple-guide-for-beginners-94e95e849bad
+- Shared LinkedIn post for 'Mastering Python Functions': https://www.linkedin.com/feed/update/urn:li:activity:7483392579842039809/
 
 Day 12 | 18 August 2026 (Tuesday)
 SOD:
@@ -132,11 +134,11 @@ Day 14 | 20 August 2026 (Thursday)
 SOD:
 - Build the full log analyzer using streaming and parallel processing.
 - Save error counts and response times into a JSON report.
-- Test the tool with large sample log files.
+- Share my Python file handling blog on LinkedIn.
 EOD:
 - Finished the log analyzer showing top errors and slow requests.
-- Added options to control batch size and worker count.
 - Checked that no log lines were skipped during testing.
+- Shared LinkedIn post for 'Python File Handling': https://www.linkedin.com/feed/update/urn:li:activity:7484879139364249600/
 
 Day 15 | 21 August 2026 (Friday)
 SOD:
@@ -181,32 +183,33 @@ EOD:
 Day 19 | 27 August 2026 (Thursday)
 SOD:
 - Learn the basics of fine-tuning models with LoRA and PEFT.
-- Understand how LoRA saves memory by updating fewer weights.
 - Set up a small training run on labeled text data.
+- Publish my data science libraries blog on Medium.
 EOD:
 - Started a LoRA fine-tuning test on a small dataset.
-- Tracked training loss and accuracy across rounds.
-- Saved the small LoRA adapter files separately.
+- Tracked training loss and saved the small adapter files.
+- Published Medium blog 'Mastering the Big Four: Python's Essential Data Science Libraries': https://medium.com/@Lalit-Mittal/mastering-the-big-four-pythons-essential-data-science-libraries-102bc9c882be
 
 Day 20 | 28 August 2026 (Friday)
 SOD:
 - Check how well the fine-tuned model works on new examples.
 - Prepare notes for the Model Review.
-- Outline my next Medium blog about LLM APIs.
+- Review Python naming conventions and ML basics for upcoming posts.
 EOD:
 - Completed Model Review comparing baseline and fine-tuned models.
 - Checked wrong answers to see where the model gets confused.
-- Wrote the draft outline and code examples for my Medium blog.
+- Finalized drafts for naming conventions and ML blogs.
 
 Day 21 | 31 August 2026 (Monday)
 SOD:
-- Finish checking and publish my new Medium blog on LLM APIs.
-- Test all Python code examples for Google GenAI SDK setup.
-- Start learning chat completion calls in detail.
+- Start learning LLM API setup and Google GenAI SDK basics.
+- Publish my naming conventions and beginner ML blogs on Medium.
+- Share my data science libraries blog on LinkedIn.
 EOD:
-- Published 'Demystifying LLM APIs: How Python Connects to Modern Language Models' on Medium.
-- Covered API keys, Google GenAI SDK, system prompts, and LLM APIs vs local models.
-- Shared the Medium blog link on Slack and saved it in Notion.
+- Tested basic Python API calls and checked SDK setup steps.
+- Published Medium blog 'The Definitive Guide to Python Naming Conventions': https://medium.com/@Lalit-Mittal/the-definitive-guide-to-python-naming-conventions-4f83b7a2f2c1
+- Published Medium blog 'Demystifying ML: A Beginner's Guide': https://medium.com/@Lalit-Mittal/demystifying-ml-a-beginners-guide-0e68fcee0a7d
+- Shared LinkedIn post for 'Mastering the Big Four': https://www.linkedin.com/feed/update/urn:li:activity:7488460867982880768/
 
 Day 22 | 01 September 2026 (Tuesday)
 SOD:
@@ -332,11 +335,11 @@ Day 34 | 17 September 2026 (Thursday)
 SOD:
 - Add chat memory so the workflow remembers earlier messages.
 - Combine chains, tools, and memory into one mini project.
-- Test follow-up questions in a multi-turn chat.
+- Share my Restaurant Management project post on LinkedIn.
 EOD:
 - Added session-based memory with a safe size limit.
 - Built the mini project handling tools and follow-up chats.
-- Checked that two separate user chats stay private.
+- Shared LinkedIn post for 'Restaurant Management & Analytics System' project: https://www.linkedin.com/feed/update/urn:li:activity:7495052671754600448/
 
 Day 35 | 18 September 2026 (Friday)
 SOD:
@@ -421,22 +424,22 @@ EOD:
 Day 43 | 30 September 2026 (Wednesday)
 SOD:
 - Add simple caching so repeated searches run faster.
-- Clear cached answers whenever documents change.
-- Compare speed with and without caching.
+- Publish my Demystifying LLM APIs blog on Medium.
+- Share a LinkedIn post explaining what powers AI tools and LLMs.
 EOD:
-- Added caching for embeddings and common queries.
-- Saw much faster replies on repeated test questions.
-- Noted why private user data should not be shared in cache.
+- Added caching for embeddings and queries, cutting repeat wait time.
+- Published Medium blog 'Demystifying LLM APIs: How Python Connects to Modern Language Models': https://medium.com/@Lalit-Mittal/demystifying-llm-apis-how-python-connects-to-modern-language-models-99b07de00091
+- Shared LinkedIn post on what powers AI tools and LLMs: https://www.linkedin.com/feed/update/urn:li:activity:7500124082525392896/
 
 Day 44 | 01 October 2026 (Thursday)
 SOD:
 - Group documents by topic tags for filtered search.
 - Add a keyword fallback if the vector DB is unavailable.
-- Draw a simple system diagram for the RAG review.
+- Share my Demystifying LLM APIs blog on LinkedIn.
 EOD:
-- Added tag filters so search only checks relevant files.
-- Tested fallback search and confirmed answers still work.
+- Added tag filters and tested fallback keyword search.
 - Finished the diagram showing each step of the RAG pipeline.
+- Shared LinkedIn post for 'Demystifying LLM APIs': https://www.linkedin.com/feed/update/urn:li:activity:7500500539349266432/
 
 Day 45 | 02 October 2026 (Friday)
 SOD:
@@ -452,11 +455,11 @@ Day 46 | 05 October 2026 (Monday)
 SOD:
 - Compare single-agent and multi-agent designs.
 - Learn how LangGraph runs step-by-step workflows with state.
-- Sketch a simple multi-agent plan with separate roles.
+- Share my LinkedIn thoughts on Model Builders vs System Architects.
 EOD:
 - Built my first LangGraph flow with conditional branching.
-- Learned why clear graph steps are safer than free-form loops.
 - Planned roles for intake, search, check, and summary steps.
+- Shared LinkedIn commentary post on AI Engineers (Model Builders vs System Architects): https://www.linkedin.com/feed/update/urn:li:activity:7501584207282978817/
 
 Day 47 | 06 October 2026 (Tuesday)
 SOD:
