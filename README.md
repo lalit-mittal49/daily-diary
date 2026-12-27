@@ -19,7 +19,7 @@ Simple, short **SOD (Start of Day)** and **EOD (End of Day)** training diary for
 ## Medium Blogs Added in EOD (8 Posts)
 
 | Day | Date | Title | Link |
-|---|---|---|---|---| 
+|---|---|---|---|---|      
 | Day 5 | 07 Aug 2026 (Fri) | Python as a beginner… | [Read](https://medium.com/@Lalit-Mittal/python-as-a-beginner-0a5dfdc63893) |
 | Day 6 | 10 Aug 2026 (Mon) | Git and GitHub | [Read](https://medium.com/@Lalit-Mittal/git-and-github-6dd007af7e57) |
 | Day 10 | 14 Aug 2026 (Fri) | Mastering Python Functions | [Read](https://medium.com/@Lalit-Mittal/mastering-python-functions-032225435736) |
