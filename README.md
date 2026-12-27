@@ -19,15 +19,15 @@ Simple, short **SOD (Start of Day)** and **EOD (End of Day)** training diary for
 ## Medium Blogs Added in EOD (8 Posts)
 
 | Day | Date | Title | Link |  
-|---|---|---|---|---|
-| Day 5 | 07 Aug 2026 (Fri) | Python as a beginner… | [Read](https://medium.com/@Lalit-Mittal/python-as-a-beginner-0a5dfdc63893) |
-| Day 6 | 10 Aug 2026 (Mon) | Git and GitHub | [Read](https://medium.com/@Lalit-Mittal/git-and-github-6dd007af7e57) |
-| Day 10 | 14 Aug 2026 (Fri) | Mastering Python Functions | [Read](https://medium.com/@Lalit-Mittal/mastering-python-functions-032225435736) |
-| Day 11 | 17 Aug 2026 (Mon) | Python File Handling: A Simple Guide for Beginners | [Read](https://medium.com/@Lalit-Mittal/python-file-handling-%E3%85%A4-%E3%85%A4-%E3%85%A4-%E3%85%A4%E3%85%A4%E3%85%A4-a-simple-guide-for-beginners-94e95e849bad) |
-| Day 19 | 27 Aug 2026 (Thu) | Mastering the Big Four: Python's Essential Data Science Libraries | [Read](https://medium.com/@Lalit-Mittal/mastering-the-big-four-pythons-essential-data-science-libraries-102bc9c882be) |
-| Day 21 | 31 Aug 2026 (Mon) | The Definitive Guide to Python Naming Conventions | [Read](https://medium.com/@Lalit-Mittal/the-definitive-guide-to-python-naming-conventions-4f83b7a2f2c1) |
-| Day 21 | 31 Aug 2026 (Mon) | Demystifying ML: A Beginner's Guide | [Read](https://medium.com/@Lalit-Mittal/demystifying-ml-a-beginners-guide-0e68fcee0a7d) |
-| Day 43 | 30 Sep 2026 (Wed) | Demystifying LLM APIs: How Python Connects to Modern Language Models | [Read](https://medium.com/@Lalit-Mittal/demystifying-llm-apis-how-python-connects-to-modern-language-models-99b07de00091) |
+|---|---|---|---|---|  
+| Day 5 | 07 Aug 2026 (Fri) | Python as a beginner… | [Read](https://medium.com/@Lalit-Mittal/python-as-a-beginner-0a5dfdc63893) |  
+| Day 6 | 10 Aug 2026 (Mon) | Git and GitHub | [Read](https://medium.com/@Lalit-Mittal/git-and-github-6dd007af7e57) |  
+| Day 10 | 14 Aug 2026 (Fri) | Mastering Python Functions | [Read](https://medium.com/@Lalit-Mittal/mastering-python-functions-032225435736) |  
+| Day 11 | 17 Aug 2026 (Mon) | Python File Handling: A Simple Guide for Beginners | [Read](https://medium.com/@Lalit-Mittal/python-file-handling-%E3%85%A4-%E3%85%A4-%E3%85%A4-%E3%85%A4%E3%85%A4%E3%85%A4-a-simple-guide-for-beginners-94e95e849bad) |  
+| Day 19 | 27 Aug 2026 (Thu) | Mastering the Big Four: Python's Essential Data Science Libraries | [Read](https://medium.com/@Lalit-Mittal/mastering-the-big-four-pythons-essential-data-science-libraries-102bc9c882be) |  
+| Day 21 | 31 Aug 2026 (Mon) | The Definitive Guide to Python Naming Conventions | [Read](https://medium.com/@Lalit-Mittal/the-definitive-guide-to-python-naming-conventions-4f83b7a2f2c1) |  
+| Day 21 | 31 Aug 2026 (Mon) | Demystifying ML: A Beginner's Guide | [Read](https://medium.com/@Lalit-Mittal/demystifying-ml-a-beginners-guide-0e68fcee0a7d) |  
+| Day 43 | 30 Sep 2026 (Wed) | Demystifying LLM APIs: How Python Connects to Modern Language Models | [Read](https://medium.com/@Lalit-Mittal/demystifying-llm-apis-how-python-connects-to-modern-language-models-99b07de00091) |  
 
 ## LinkedIn Posts Added in EOD (8 Posts)
 
